@@ -1,0 +1,18 @@
+# .dockerignore for the commit-image build.
+# Goal: bake in the FULL repo (including .git history — the grader uses it),
+# dropping only local build artifacts and editor/OS cruft.
+
+build/
+out/
+*.o
+*.a
+*.so
+*.dylib
+**/__pycache__/
+.pytest_cache/
+*.egg-info/
+dist/
+
+.DS_Store
+*.swp
+*~

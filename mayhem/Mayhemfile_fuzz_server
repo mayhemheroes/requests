@@ -1,0 +1,8 @@
+# Mayhem target: requests HTTP server response fuzz harness (Atheris/libFuzzer).
+project: requests
+target: fuzz_server
+
+cmds:
+  - cmd: /mayhem/fuzz_server.pkg
+    libfuzzer: true
+    timeout: 50

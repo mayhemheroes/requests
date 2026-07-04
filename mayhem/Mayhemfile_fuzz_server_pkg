@@ -1,0 +1,9 @@
+# Mayhem target: requests HTTP server response fuzz harness (PyInstaller onefile ELF).
+# PyInstaller bundles need libfuzzer mode for edge collection; file-input (@@) yields 0 edges.
+project: requests
+target: fuzz_server.pkg
+
+cmds:
+  - cmd: /mayhem/fuzz_server.pkg
+    libfuzzer: true
+    timeout: 50

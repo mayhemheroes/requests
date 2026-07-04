@@ -1,0 +1,8 @@
+# Mayhem target: OSS-Fuzz requests_mock harness (Atheris/libFuzzer).
+project: requests
+target: fuzz_requests
+
+cmds:
+  - cmd: /mayhem/fuzz_requests
+    libfuzzer: true
+    timeout: 50
